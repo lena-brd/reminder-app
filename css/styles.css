@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-color: #e76f51;
+  --primary-dark-blue-color: #264653;
+}
+
+ul {
+  list-style: none;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.6;
+  background: var(--main-color);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  height: 100vh;
+}
+
+.container-card {
+  width: 670px;
+  background: #fff;
+  display: flex;
+  gap: 20px;
+  box-shadow: 0px 5px 15px 2px rgba(158, 33, 26, 0.41);
+}
+
+/* left card */
+.card-menu {
+  background: var(--primary-dark-blue-color);
+  color: #fff;
+  padding: 20px;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.card-menu .main-list div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  margin: 10px 0;
+}
+
+.card-menu .search-menu input {
+  border: 2px solid transparent;
+  background: #385866;
+  color: #fff;
+  padding: 10px 5px;
+  border-radius: 30px;
+}
+
+.card-menu .search-menu input::placeholder {
+  color: #c4c4c4;
+  padding: 0 5px;
+}
+
+.card-menu .search-menu input:focus {
+  outline: none;
+  border-color: var(--main-color);
+}
+
+.card-menu .search-menu input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+.card-menu .main-list span {
+  background: #08344a;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.card-menu .active {
+  background: #fff;
+  color: var(--primary-dark-blue-color);
+  border-radius: 5px;
+}
+
+.card-menu .active span {
+  background: #e4e2e2;
+}
+
+/* right card */
+.card-list {
+  width: 100%;
+  padding: 20px 10px;
+  color: var(--primary-dark-blue-color);
+}
+
+.card-list .menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.card-list .menu i {
+  color: #a1a1a1;
+}
+
+.card-list .closed {
+  background: #e4e2e2;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.card-list .electronics,
+.card-list .books,
+.card-list .car {
+  margin: 5px 0px;
+}
+
+.card-list li {
+  color: #385866;
+  padding: 2px 5px;
+  font-size: 14px;
+}
